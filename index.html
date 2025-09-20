@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TIC TAC TOE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <div class="header">
+    <div class="title"><h1>TIC TAC TOE</h1></div>
+    <div class="controls">
+      <select id="mode">
+        <option value="human">Human vs Human</option>
+        <option value="computer">Human vs Computer</option>
+      </select>
+      <select id="difficulty" style="display:none">
+        <option value="easy">Easy</option>
+        <option value="hard">Hard (Unbeatable)</option>
+      </select>
+      <button id="newMatch" class="btn-primary">New Match</button>
+    </div>
+  </div>
+
+  <section>
+    <div id="board" class="board"></div>
+    <div style="margin-top:10px;display:flex;justify-content:space-between">
+      <div id="roundText">Round: 0 / 5</div>
+      <div id="turnText">Turn: X</div>
+    </div>
+  </section>
+
+  <aside class="sidebar">
+    <div class="score-row"><div class="score-label">X Wins</div><div id="xWins">0</div></div>
+    <div class="score-row"><div class="score-label">O Wins</div><div id="oWins">0</div></div>
+    <div class="score-row"><div class="score-label">Draws</div><div id="draws">0</div></div>
+    <div class="status" id="status">Ready — X starts</div>
+  </aside>
+</main>
+
+<!-- Modal -->
+<div id="finalModal" class="modal" aria-hidden="true">
+  <div class="modal-content" role="dialog" aria-modal="true">
+    <h2 id="finalMessage"></h2>
+    <div class="modal-actions" id="modalActions"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
